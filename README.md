@@ -24,18 +24,18 @@ for line in Path("or.jsonl").read_text(encoding="utf-8").splitlines():
         print(record["meeting_source_url"], record["meeting_source_last_checked_date"])
 ```
 
-## August 2026 snapshot
+## Coverage and last checks
 
 Total locations checked: 38,707.
 
 - 🟢 21,319 identified meeting endpoints
-- 🟢 20,085 reviewed
-- 🟡 1,234 awaiting review
+- 🟢 20,086 reviewed
+- 🟡 1,233 awaiting review
 - 🔴 17,388 locations without an identified meeting endpoint
 
 > 17,388 records are marked `needs_source`. The roster includes these governments even though no qualifying source was identified. They may still hold meetings and publish records.
 
-Of the 20,085 reviewed entries, 19,997 were marked working, 75 blocked and 13 empty. The last recorded checks range from August 14 to August 29, 2026. Check the date on each record before relying on it. Several governments can share a meeting portal.
+Of the 20,086 reviewed entries, 20,000 were marked working, 75 blocked and 11 empty. The latest review covered 12 records on December 29, 2026. Other source checks date to August 2026. Check the date on each record before relying on it. Several governments can share a meeting portal.
 
 The starting roster uses the Census Bureau’s 2022 Government Units Listing. Coverage of Tribal governments, special districts, unincorporated communities and newer governments is incomplete. Read the [methodology](methodology/README.md) for the selection and review process.
 
